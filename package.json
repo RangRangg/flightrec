@@ -1,0 +1,51 @@
+{
+  "name": "flightrec",
+  "version": "0.1.0",
+  "description": "Local-first Agent Flight Recorder: transparent HTTP/SSE LLM proxy, MCP stdio wrapper, SQLite WAL storage, deterministic replay, and timeline Web UI",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/storage/db.js",
+  "bin": {
+    "flightrec": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "public",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "ai-agents",
+    "llm-proxy",
+    "mcp",
+    "flight-recorder",
+    "sqlite",
+    "debugging",
+    "replay"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RangRangg/flightrec.git"
+  },
+  "homepage": "https://github.com/RangRangg/flightrec#readme",
+  "bugs": {
+    "url": "https://github.com/RangRangg/flightrec/issues"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.mjs",
+    "start": "node dist/cli.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^13.2.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3"
+  }
+}
