@@ -15,7 +15,7 @@ import {
 import { INLINE_BLOB_THRESHOLD_BYTES } from "./storage/blobs.js";
 import { openRecorderDb, resolveRecorderPaths } from "./storage/db.js";
 
-const VERSION = "0.1.0";
+const VERSION = "0.1.1";
 
 function printHelp(): void {
   console.log(`flightrec ${VERSION} - Agent Flight Recorder

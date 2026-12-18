@@ -1,6 +1,6 @@
 {
   "name": "flightrec",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Local-first Agent Flight Recorder: transparent HTTP/SSE LLM proxy, MCP stdio wrapper, SQLite WAL storage, deterministic replay, and timeline Web UI",
   "license": "MIT",
   "type": "module",
